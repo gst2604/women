@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Women Safety App</string>
+    <string name="emergency_help_needed">Emergency help\nNeeded?</string>
+    <string name="press_button_sos">Press the button to send SOS</string>
+    <string name="police">Police</string>
+    <string name="women_helpline">Women helpline</string>
+    <string name="nearby_help">Nearby help</string>
+    <string name="alert_friends">Alert Friends</string>
+    <string name="sos_triggered">SOS Triggered! Sending emergency alerts...</string>
+    <string name="finding_nearby_help">Finding nearby help...</string>
+    <string name="alerting_contacts">Alerting trusted contacts...</string>
+    <string name="location_tracking">Location tracking</string>
+    <string name="chat_with_help">Chat with help</string>
+    <string name="safety_tips">Safety tips</string>
+    <string name="profile_settings">Profile &amp; Settings</string>
+    <string name="permission_needed">Permission needed to make calls</string>
+    <string name="all_permissions_granted">All permissions granted!</string>
+    <string name="permissions_required">Some permissions are required for safety features</string>
+</resources> 
